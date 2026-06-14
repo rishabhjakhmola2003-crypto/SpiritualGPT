@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# React
+node_modules/
+dist/
+
+# Environment files
+.env
+
+# ChromaDB
+chroma_db/
+
+# Large files
+data/bg_complete.txt
+data/Bhagavad-gita-As-It-Is.pdf
